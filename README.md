@@ -1,33 +1,28 @@
-### Tuition Manager
+# Tuition Manager
 
-Student, attendance and fee manager for tuition centers
+A simple app built on the Frappe framework to manage a tuition center:
+students, batches, daily attendance, and monthly fees.
 
-### Installation
+## Features
+- Batches with a monthly fee
+- Student records linked to a batch (fee fills in automatically)
+- Daily attendance with a "Load Students" button
+- Monthly fee tracking with automatic balance and status (Unpaid, Partly Paid, Paid)
+- Duplicate protection for attendance and fees
+- Pending Fees report
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+## Install
+bench get-app https://github.com/Chinthak123/tuition-manager
+bench --site yoursite install-app tuition_manager
 
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app tuition_manager
-```
+## Screenshots
+<img width="850" height="571" alt="Screenshot 2026-11-28 153234" src="https://github.com/user-attachments/assets/c92b1153-b54a-460b-bef3-2a9fe4ac47c0" />
+<img width="1681" height="747" alt="Screenshot 2026-11-28 153336" src="https://github.com/user-attachments/assets/fdb3b95d-8713-4026-81e9-491ebb72a781" />
+<img width="1642" height="536" alt="Screenshot 2026-11-28 153351" src="https://github.com/user-attachments/assets/1fabb0c9-bc7f-40fc-9be4-9707d5e6e0f4" />
 
-### Contributing
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+## Built with
+Frappe Framework (Python, JavaScript, MariaDB)
 
-```bash
-cd apps/tuition_manager
-pre-commit install
-```
-
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### License
-
-gpl-3.0
+## License
+GPL-3.0
